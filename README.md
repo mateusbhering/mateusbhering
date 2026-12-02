@@ -13,3 +13,5 @@ Estagiário de Engenharia de Dados na dti digital. Tecnólogo em ADS pela FIAP, 
 - [correcao_pilares](https://github.com/mateusbhering/correcao_pilares): automação em AutoLISP para desenhos estruturais
 
 [LinkedIn](https://www.linkedin.com/in/mateusbhering) · [Lattes](https://busca-cv-lattes.cnpq.br/curriculo/8191462743695986)
+
+Success is a human being capable of doing something today that they couldn't do yesterday.
