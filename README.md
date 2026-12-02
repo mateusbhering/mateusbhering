@@ -12,4 +12,4 @@ Estagiário de Engenharia de Dados na dti digital. Tecnólogo em ADS pela FIAP, 
 - [Analytics de Taverna](https://analyticsdetaverna.com.br): projeto de iniciação científica com Next.js, FastAPI e Gemini
 - [correcao_pilares](https://github.com/mateusbhering/correcao_pilares): automação em AutoLISP para desenhos estruturais
 
-[LinkedIn](https://www.linkedin.com/in/mateusbhering)
+[LinkedIn](https://www.linkedin.com/in/mateusbhering) · [Lattes](https://busca-cv-lattes.cnpq.br/curriculo/8191462743695986)
