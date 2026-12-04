@@ -8,6 +8,7 @@ Estagiário de Engenharia de Dados na dti digital. Tecnólogo em ADS pela FIAP, 
 
 **Projetos**
 
+- [Lakehouse saúde mental no SUS-MG](https://github.com/mateusbhering/lakehouse-saude.mental-sus): lakehouse no Databricks com dados do SUS: internações por transtornos mentais em MG (SIH, CNES, IBGE) em arquitetura medallion, com pipelines Lakeflow e dashboard AI/BI.
 - [pipeline_etl_f1](https://github.com/mateusbhering/pipeline_etl_f1): pipeline ETL com dados da Fórmula 1 (OpenF1 → Parquet → PostgreSQL, Airflow + Docker)
 - [Analytics de Taverna](https://analyticsdetaverna.com.br): projeto de iniciação científica com Next.js, FastAPI e Gemini
 - [correcao_pilares](https://github.com/mateusbhering/correcao_pilares): automação em AutoLISP para desenhos estruturais
