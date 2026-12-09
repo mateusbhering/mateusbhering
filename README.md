@@ -8,6 +8,7 @@ Estagiário de Engenharia de Dados na dti digital. Tecnólogo em ADS pela FIAP, 
 
 **Projetos**
 
+- [Espectro em Dados](https://github.com/mateusbhering/espectro-em-dados): prevalência do Transtorno do Espectro Autista (TEA) no Brasil com dados do Censo 2022 do IBGE (API SIDRA), em pipeline medallion SQL-first no Databricks com Unity Catalog e Delta Lake. Recortes por região, UF, município, sexo, idade, cor ou raça e escolarização.
 - [Lakehouse saúde mental no SUS-MG](https://github.com/mateusbhering/lakehouse-saude.mental-sus): lakehouse no Databricks com dados do SUS: internações por transtornos mentais em MG (SIH, CNES, IBGE) em arquitetura medallion, com pipelines Lakeflow e dashboard AI/BI.
 - [Analytics de Taverna](https://analyticsdetaverna.com.br): projeto de iniciação científica durante a graduação na FIAP com Next.js, FastAPI e Gemini
 - [pipeline_etl_f1](https://github.com/mateusbhering/pipeline_etl_f1): pipeline ETL com dados da Fórmula 1 (OpenF1 → Parquet → PostgreSQL, Airflow + Docker)
