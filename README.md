@@ -2,7 +2,7 @@
 
 Engenharia de Dados · Belo Horizonte, Brasil
 
-Estagiário de Engenharia de Dados na dti digital. Tecnólogo em ADS pela FIAP, iniciando Ciência da Computação em 2027. Antes da tecnologia, trabalhei com engenharia estrutural e tive uma breve passagem pela Medicina, de onde vem meu interesse por Machine Learning aplicado à saúde, especialmente saúde mental e neurociência.
+Estagiário de Engenharia de Dados na dti digital. Tecnólogo em ADS pela FIAP, iniciando Ciência da Computação e Pós-graduação em Machine Learning Engineering em 2027. Antes da tecnologia, trabalhei com engenharia estrutural e tive uma breve passagem pela Medicina, de onde vem meu interesse por Machine Learning aplicado à saúde, especialmente saúde mental e neurociência.
 
 **Stack:** Python, Databricks, PySpark, Apache Iceberg, Airflow, AWS (Glue, Athena, S3, DMS), PostgreSQL, Oracle PL/SQL, Docker
 
